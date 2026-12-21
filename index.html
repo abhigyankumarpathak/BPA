@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join BPA | Business Professionals of America</title>
+<meta name="description" content="Compete, earn certifications and travel with your school's Business Professionals of America chapter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+
+<!-- =====================================================
+     EDIT THIS BLOCK. Everything chapter-specific is here.
+     ===================================================== -->
+<script>
+const SITE = {
+  chapter: "Your School BPA",
+  meeting: "Add your meeting day and time",
+  room:    "Add your room number",
+  advisor: "Add your advisor's name",
+  email:   "chapter@example.org"   // use a school or chapter address, not a student's own
+};
+</script>
+
+<style>
+:root{
+  --ink:#0f1b3d; --blue:#1f45d8; --deep:#16329f; --sun:#ffc42e;
+  --paper:#ffffff; --mist:#eef2fc; --line:#cfd8f0; --soft:#4b5678;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 Archivo,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2{font-stretch:118%;font-weight:750;line-height:1.05;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.8rem,4vw,2.7rem)}
+h3{margin:0;font-size:1.2rem;line-height:1.3}
+p{margin:0}
+a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:4px}
+section{padding:88px 0}
+.lead{margin-top:16px;max-width:58ch;color:var(--soft)}
+
+.hero{background:var(--blue);color:#fff;padding:0;overflow:hidden}
+.hero a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding:22px 0;border-bottom:1px solid rgba(255,255,255,.35)}
+nav strong{margin-right:auto;font-size:1.1rem}
+nav a{text-decoration:none;padding:6px 0}
+nav a:hover{text-decoration:underline}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center;padding:56px 0 96px;clip-path:inset(0 -80px)}
+h1{font-size:clamp(2.5rem,6.4vw,4.6rem)}
+.hero p.intro{margin:24px 0 32px;font-size:1.2rem;max-width:44ch}
+.hero a.btn,.btn{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;text-decoration:none;padding:14px 24px;border-radius:8px}
+.btn:hover{background:#ffd25e}
+
+.badge-wrap{position:relative;padding-top:96px;max-width:340px;width:100%;margin:0 auto}
+.badge-wrap::before{content:"";position:absolute;left:50%;top:-220px;height:330px;width:26px;margin-left:-13px;background:var(--sun)}
+.badge{position:relative;background:#fff;color:var(--ink);border-radius:16px;padding:44px 24px 24px;box-shadow:0 24px 48px rgba(8,18,64,.35)}
+.badge::before{content:"";position:absolute;top:14px;left:50%;width:64px;height:12px;margin-left:-32px;border-radius:6px;background:var(--deep)}
+.badge .conf{font-weight:700;color:var(--blue)}
+.badge label{display:block;margin-top:18px;font-size:.9rem;color:var(--soft)}
+.badge input,.badge select{width:100%;font:inherit;color:var(--ink);background:transparent;border:0;border-bottom:2px solid var(--line);padding:6px 0;border-radius:0}
+.badge input{font-size:1.7rem;font-weight:750;font-stretch:112%}
+.badge input::placeholder{color:#7a86aa}
+.badge select{font-weight:600}
+.badge .tip{margin-top:18px;background:var(--mist);border-radius:8px;padding:12px 14px;font-size:.95rem;line-height:1.45;min-height:5.2em}
+
+.areas{margin:40px 0 28px;padding:0;list-style:none;border-top:2px solid var(--ink)}
+.areas li{display:grid;grid-template-columns:1fr 1.3fr;gap:8px 32px;padding:20px 0;border-bottom:1px solid var(--line)}
+.areas p{color:var(--soft)}
+
+.road{background:var(--mist)}
+.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:48px 0 0;padding:0;list-style:none}
+.stages li{position:relative;padding:36px 28px 0 0;border-top:4px solid var(--blue)}
+.stages li::before{content:"";position:absolute;top:-13px;left:0;width:22px;height:22px;border-radius:50%;background:var(--mist);border:4px solid var(--blue)}
+.stages li:last-child::before{background:var(--sun)}
+.stages p{margin-top:8px;color:var(--soft)}
+
+table{width:100%;border-collapse:collapse;margin-top:36px}
+td{padding:14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:11rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;padding-right:20px}
+tr.past{color:#69749a}
+tr.past td:last-child::after{content:" (passed)"}
+.note{margin-top:18px;font-size:.95rem;color:var(--soft)}
+
+.join{background:var(--ink);color:#fff}
+.join-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.join .lead{color:#c9d3f3;margin-bottom:32px}
+dl{margin:0}
+dl div{padding:16px 0;border-bottom:1px solid #35437a}
+dt{color:#b3c0ec;font-size:.95rem}
+dd{margin:2px 0 0;font-size:1.2rem;font-weight:600;overflow-wrap:anywhere}
+dd a{color:#fff}
+footer{padding:32px 0;font-size:.95rem;color:var(--soft)}
+
+@media (max-width:800px){
+  section{padding:64px 0}
+  .hero{padding:0}
+  .hero-grid,.join-grid{grid-template-columns:1fr;gap:40px}
+  .hero-grid{padding:32px 0 72px}
+  .badge-wrap{padding-top:40px}
+  .badge-wrap::before{top:0;height:60px}
+  nav strong{width:100%}
+  .areas li{grid-template-columns:1fr}
+  .stages{grid-template-columns:1fr;border-left:4px solid var(--blue);margin-left:10px}
+  .stages li{border-top:0;padding:0 0 32px 30px}
+  .stages li:last-child{padding-bottom:0}
+  .stages li::before{top:2px;left:-13px}
+}
+@media (max-width:480px){
+  td{display:block;border:0;padding:0}
+  td:first-child{padding-top:14px}
+  td:last-child{padding-bottom:14px;border-bottom:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <strong data-fill="chapter">BPA</strong>
+      <a href="#compete">Compete</a>
+      <a href="#road">Road to Denver</a>
+      <a href="#dates">Dates</a>
+      <a href="#join">Join</a>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <h1>Learn business by competing in it.</h1>
+        <p class="intro">Business Professionals of America is a student organization where you code, design, pitch, analyze and present, then take your work to regional, state and national stages.</p>
+        <a class="btn" href="#join">Come to a meeting</a>
+      </div>
+      <div class="badge-wrap">
+        <div class="badge">
+          <p class="conf">National Leadership Conference 2027</p>
+          <label for="name">Your name</label>
+          <input id="name" type="text" maxlength="18" placeholder="Type it here" autocomplete="off">
+          <label for="pick">What do you like doing?</label>
+          <select id="pick">
+            <option value="Try Management Information Systems. It includes Python programming, SQL databases and networking.">Coding and tech</option>
+            <option value="Try Digital Communication & Design, the area for design and media work.">Designing things</option>
+            <option value="Try Finance, the area for accounting, banking and financial analysis.">Working with money</option>
+            <option value="Try Management, Marketing & Communication, the area for pitching, speaking and leading.">Pitching and speaking</option>
+            <option value="Try Business Administration, the area for running an office smoothly.">Organizing people and files</option>
+            <option value="Try Health Administration, the business side of medicine.">Health care</option>
+          </select>
+          <p class="tip" id="tip" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="compete">
+  <div class="wrap">
+    <h2>Six areas to compete in</h2>
+    <p class="lead">Some events are tests, some are projects you present to judges. You can enter on your own or with a team.</p>
+    <ul class="areas">
+      <li><h3>Management Information Systems</h3><p>Python, SQL, networking and server administration.</p></li>
+      <li><h3>Digital Communication &amp; Design</h3><p>Design and media projects for screen and print.</p></li>
+      <li><h3>Finance</h3><p>Accounting, banking and financial analysis.</p></li>
+      <li><h3>Management, Marketing &amp; Communication</h3><p>Pitches, presentations, marketing and leadership.</p></li>
+      <li><h3>Business Administration</h3><p>The software and office skills every company runs on.</p></li>
+      <li><h3>Health Administration</h3><p>The business side of medicine.</p></li>
+    </ul>
+    <p><a href="https://bpa.org/students/compete/competitive-event-listing/">See the full event list on bpa.org</a></p>
+  </div>
+</section>
+
+<section class="road" id="road">
+  <div class="wrap">
+    <h2>The road to Denver</h2>
+    <p class="lead">Do well at one level and you can advance to the next.</p>
+    <ol class="stages">
+      <li><h3>Regional or district</h3><p>Your first round, against schools near you.</p></li>
+      <li><h3>State</h3><p>The State Leadership Conference brings together chapters from across the state.</p></li>
+      <li><h3>National</h3><p>May 5&ndash;9, 2027, at the Gaylord Rockies in Denver, Colorado.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="dates">
+  <div class="wrap">
+    <h2>National dates for 2027</h2>
+    <!-- To add a date, copy one <tr> line. data-date (YYYY-MM-DD) marks it as passed automatically. -->
+    <table>
+      <tbody>
+        <tr data-date="2027-01-01"><td>January 1</td><td>National conference pin design contest closes</td></tr>
+        <tr data-date="2027-01-15"><td>January 15</td><td>National Virtual Events submissions due</td></tr>
+        <tr data-date="2027-02-15"><td>February 15</td><td>National conference registration opens</td></tr>
+        <tr data-date="2027-03-15"><td>March 15</td><td>Scholarship applications due</td></tr>
+        <tr data-date="2027-04-01"><td>April 1</td><td>National conference registration and project submissions due</td></tr>
+        <tr data-date="2027-05-09"><td>May 5&ndash;9</td><td>National Leadership Conference, Denver</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Regional and state deadlines come earlier, so ask your advisor. Check national dates on <a href="https://bpa.org/nlc_conference/2027-nlc/dates-and-deadlines/">bpa.org</a> before you rely on them.</p>
+  </div>
+</section>
+
+<section class="join" id="join">
+  <div class="wrap join-grid">
+    <div>
+      <h2>Come to one meeting</h2>
+      <p class="lead">You don't need experience or an event in mind. Show up, meet the team and find something you'd like to try.</p>
+      <a class="btn" data-mail href="#join">Email the chapter</a>
+    </div>
+    <dl>
+      <div><dt>When</dt><dd data-fill="meeting"></dd></div>
+      <div><dt>Where</dt><dd data-fill="room"></dd></div>
+      <div><dt>Advisor</dt><dd data-fill="advisor"></dd></div>
+      <div><dt>Email</dt><dd><a data-mail data-fill="email" href="#join"></a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Made by <span data-fill="chapter">our chapter</span>. This is not an official Business Professionals of America site. For the national organization, visit <a href="https://bpa.org">bpa.org</a>.</div>
+</footer>
+
+<script>
+document.querySelectorAll("[data-fill]").forEach(el => el.textContent = SITE[el.dataset.fill]);
+document.querySelectorAll("[data-mail]").forEach(el => el.href = "mailto:" + SITE.email);
+const pick = document.getElementById("pick"), tip = document.getElementById("tip");
+const showTip = () => tip.textContent = pick.value;
+pick.addEventListener("change", showTip); showTip();
+const now = new Date();
+document.querySelectorAll("tr[data-date]").forEach(r => {
+  if (now > new Date(r.dataset.date + "T23:59:59")) r.classList.add("past");
+});
+</script>
+</body>
+</html>
